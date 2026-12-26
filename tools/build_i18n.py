@@ -21,7 +21,7 @@ RTL = {'ar', 'fa', 'he', 'ur'}
 HTML_LANG = {'es-mx': 'es-MX', 'es-ar': 'es-AR', 'es-co': 'es-CO', 'es-cl': 'es-CL', 'pt-br': 'pt-BR'}
 SCRIPT_FONTS = {'ar', 'fa', 'he', 'hi', 'hy', 'bn', 'ka', 'th', 'ur'}
 # Strings used by page scripts rather than the HTML itself.
-SCRIPT_KEYS = ['Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia East', 'South Asia', 'Oceania', 'North America',
+SCRIPT_KEYS = ['Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia East', 'Asia South', 'Oceania', 'North America',
                'Latin America', 'Caribbean', 'All regions', 'Showing {n} of {total} country profiles',
                'Showing all {n} pieces', 'Showing {n} of {total} pieces', 'Guide not found',
                'Choose a country from the country list to read its guide.', '{country} Country Guide',
