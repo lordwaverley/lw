@@ -2,7 +2,7 @@
 Run from the repository root after adding a guide or a language: python3 tools/build_sitemap.py"""
 import os, re
 SITE = 'https://www.lordwaverley.com/'
-PAGES = ['index.html', 'country-insights.html', 'articles-speeches.html']
+PAGES = ['index.html', 'country-insights.html', 'articles-speeches.html', 'privacy.html']
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 langs = sorted(f[:-5] for f in os.listdir(os.path.join(root, 'i18n')) if f.endswith('.json') and os.path.isdir(os.path.join(root, f[:-5])))
 urls = []
