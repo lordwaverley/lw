@@ -75,8 +75,8 @@ LANGUAGES
     are in assets/fonts (SIL Open Font License).
 
 EXPORT CREDIT AND INVESTMENT COVER
-  * export-credit-investment-cover.html is a companion page to the Country Guides, linked above the
-    country list in every language. Country Guides link to it, so keep the address.
+  * export-credit-investment-cover.html is a companion page to the Country Guides, linked from the
+    home page, below "Explore the Country Guides", in every language. Country Guides link to it, so keep the address.
   * The page is translated into every site language; its PDF
     (assets/guides/Waverley_Export_Credit_Reference.pdf) stays in English.
 
