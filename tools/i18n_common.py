@@ -1,7 +1,7 @@
 """Shared helpers for the site translation build. English pages at the root are the source."""
 import re, html
 
-PAGES = ["index.html", "articles-speeches.html", "country-insights.html", "guide.html", "privacy.html"]
+PAGES = ["index.html", "articles-speeches.html", "country-insights.html", "guide.html", "privacy.html", "export-credit-investment-cover.html"]
 ATTRS = ["placeholder", "aria-label", "title", "alt"]
 TOKEN = re.compile(r'(<!--.*?-->|<script\b.*?</script>|<style\b.*?</style>|<[^>]+>)', re.S | re.I)
 

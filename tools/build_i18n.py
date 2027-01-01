@@ -120,6 +120,9 @@ for lang in LANGS:
     for page in PAGES:
         src = read(page)
         src = re.sub(re.escape(HEAD_START) + r'.*?' + re.escape(HEAD_END) + r'\n?', '', src, flags=re.S)
+        if page == 'export-credit-investment-cover.html':
+            # These describe the English page only; search engines use the hreflang links instead.
+            src = re.sub(r'<link rel="canonical"[^>]*>\n|<meta property="og:(?:title|description)"[^>]*>\n|<script type="application/ld\+json">.*?</script>\n', '', src, flags=re.S)
         out = walk(src, t, t, t)
         attrs = 'lang="%s"%s data-root="../"' % (HTML_LANG.get(lang, lang), ' dir="rtl"' if lang in RTL else '')
         out = re.sub(r'<html[^>]*>', '<html %s>' % attrs, out, count=1)

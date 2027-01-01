@@ -139,7 +139,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
       </div>
 
-      <p style="margin: 24px 0 0; font-size: 16px"><a href="../export-credit-investment-cover.html" hreflang="en" style="display: inline-block; background: #DCCBA4; color: #1F2A3A; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 2px">Εξαγωγικές πιστώσεις και ασφάλιση επενδύσεων</a></p>
+      <p style="margin: 24px 0 0; font-size: 16px"><a href="export-credit-investment-cover.html" style="display: inline-block; background: #1F2A3A; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 2px">Εξαγωγικές πιστώσεις και ασφάλιση επενδύσεων</a></p>
       <p id="count-line" aria-live="polite" style="margin: 24px 0; font-size: 14px; color: #4A5568">Εμφανίζονται 209 από 209 προφίλ χωρών</p>
 
       <div id="country-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px">
@@ -163,7 +163,6 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
   var REGIONS = ["All", "Europe", "Africa", "Middle East", "Eurasia", "Asia East", "Asia South", "Oceania", "North America", "Latin America", "Caribbean"];
   var BAND = {"Europe": "#5B7286", "Africa": "#A88B57", "Middle East": "#9C6B5E", "Eurasia": "#7B6F8E", "Asia East": "#5E8580", "Asia South": "#8E8456", "Oceania": "#4F7A93", "North America": "#6C7A89", "Latin America": "#B07A5A", "Caribbean": "#5C8F8A"};
   var TINT = {"Europe": "#EBEEF0", "Africa": "#F5F1EB", "Middle East": "#F3EDEC", "Eurasia": "#EFEEF1", "Asia East": "#ECF0F0", "Asia South": "#F1F0EB", "Oceania": "#EAEFF2", "North America": "#EDEFF1", "Latin America": "#F6EFEB", "Caribbean": "#EBF2F1"};
-  var ACCENT = {"Europe": "#4D6172", "Africa": "#8F764A", "Middle East": "#855B50", "Eurasia": "#695E79", "Asia East": "#50716D", "Asia South": "#797049", "Oceania": "#43687D", "North America": "#5C6874", "Latin America": "#96684C", "Caribbean": "#4E7A75"};
   var LW = window.LW || { lang: 'en', root: '', t: function (s, v) { return s.replace(/\{(\w+)\}/g, function (m, k) { return v[k]; }); }, country: function (code, name) { return name; } };
   function T(s, v) { return LW.t(s, v || {}); }
   var NAME = {};
@@ -205,10 +204,10 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
     grid.innerHTML = shown.map(function (d, i) {
       var heading = i === 0 || shown[i - 1][2] !== d[2] ? '<h2 style="grid-column: 1 / -1; margin: 24px 0 4px; padding-inline-start: 14px; border-inline-start: 5px solid ' + BAND[d[2]] + '; font-size: 24px; color: #1F2A3A">' + esc(T(d[2])) + '</h2>' : '';
       var tag = d[3] ? T(d[2]) + ' · ' + d[3] : T(d[2]);
-      return heading + '<a href="guide.html?country=' + d[4] + '" style="background: ' + TINT[d[2]] + '; border: 1px solid ' + BAND[d[2]] + '; border-top: 4px solid ' + BAND[d[2]] + '; text-decoration: none; color: #1F2A3A; padding: 24px; display: flex; flex-direction: column; gap: 18px; min-height: 140px; justify-content: space-between">' +
-        '<span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="font-family: \'Cormorant Garamond\', Georgia, serif; font-size: 26px; font-weight: 600; line-height: 1.1; color: ' + ACCENT[d[2]] + '">' + esc(NAME[d[4]]) + '</span>' +
+      return heading + '<a href="guide.html?country=' + d[4] + '" style="background: ' + TINT[d[2]] + '; border: 1px solid ' + BAND[d[2]] + '; border-top: 4px solid ' + BAND[d[2]] + '; text-decoration: none; color: #1F2A3A; display: flex; flex-direction: column; min-height: 140px">' +
+        '<span style="flex: 1; background: #1F2A3A; padding: 20px; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="min-width: 0; overflow-wrap: break-word; font-family: \'Cormorant Garamond\', Georgia, serif; font-size: 26px; font-weight: 600; line-height: 1.1; color: #DCCBA4">' + esc(NAME[d[4]]) + '</span>' +
         '<span style="flex: none; display: flex; gap: 6px">' + d[1].split(' ').filter(Boolean).map(function (c) { return '<img src="../' + LW.root + 'assets/flags/' + c.toLowerCase() + '.svg" alt="" width="40" height="30" loading="lazy" style="width: 40px; height: 30px; object-fit: cover; border: 1px solid #D5CEC0; border-radius: 2px; background: #FFFFFF">'; }).join('') + '</span></span>' +
-        '<span style="display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: #4A5568"><span>' + esc(tag) + '</span>' + arrow + '</span></a>';
+        '<span style="padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: #4A5568"><span>' + esc(tag) + '</span>' + arrow + '</span></a>';
     }).join('');
     countLine.textContent = T('Showing {n} of {total} country profiles', { n: shown.length, total: DATA.length });
     empty.hidden = shown.length !== 0;

@@ -77,8 +77,8 @@ LANGUAGES
 EXPORT CREDIT AND INVESTMENT COVER
   * export-credit-investment-cover.html is a companion page to the Country Guides, linked above the
     country list in every language. Country Guides link to it, so keep the address.
-  * The page and its PDF (assets/guides/Waverley_Export_Credit_Reference.pdf) are in English only for now.
-    Once translated, add the page to PAGES in tools/i18n_common.py and tools/build_sitemap.py.
+  * The page is translated into every site language; its PDF
+    (assets/guides/Waverley_Export_Credit_Reference.pdf) stays in English.
 
 SUPPLIER REGISTRATION (ON HOLD)
   * The "Register as a Supplier" form is built and translated but its button is removed from the
