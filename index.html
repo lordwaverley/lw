@@ -91,8 +91,10 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-enq input,.lw-enq select,.lw-enq textarea{width:100%;min-height:46px;font:400 16px Inter,system-ui,sans-serif;color:#0E1A2B;background:#FFFFFF;border:1px solid #8C8676;border-radius:2px;padding:10px 12px}
 .lw-enq :is(input,select,textarea):focus{outline:2px solid #7A5C2E;outline-offset:1px}
 .lw-enq button{justify-self:start;min-height:48px;padding:0 28px;border:0;border-radius:2px;background:#0E1A2B;color:#DCCBA4;font:600 16px Inter,system-ui,sans-serif;cursor:pointer}
+.lw-enq label>span::after{content:" *";color:#C62828;font-weight:700}
+.lw-enq .is-missing{border-color:#C62828;box-shadow:0 0 0 1px #C62828}
 .lw-enq-note{margin:0;font-size:14px;color:#4A5568}
-.lw-enq-status{margin:0;font-size:15px;font-weight:600;color:#1F5E3A}.lw-enq-status:empty{display:none}.lw-enq-status.is-error{color:#9B2C2C}.lw-enq-status:focus{outline:none}.lw-enq button:disabled{opacity:.6;cursor:default}.lw-enq button:focus-visible{outline:2px solid #7A5C2E;outline-offset:2px}.lw-enq label{min-width:0;overflow-wrap:anywhere;justify-content:flex-end}
+.lw-enq-status{margin:0;font-size:15px;font-weight:600;color:#1F5E3A}.lw-enq-status:empty{display:none}.lw-enq-status.is-error{color:#C62828}.lw-enq-status:focus{outline:none}.lw-enq button:disabled{opacity:.6;cursor:default}.lw-enq button:focus-visible{outline:2px solid #7A5C2E;outline-offset:2px}.lw-enq label{min-width:0;overflow-wrap:anywhere;justify-content:flex-end}
 @media (max-width:560px){.lw-enq{grid-template-columns:minmax(0,1fr);padding:24px 20px}.lw-enq button{justify-self:stretch}}
 </style>
 <!-- i18n:head -->
@@ -439,9 +441,9 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
           <option value="Other">Other</option>
         </select></label>
         <label class="wide" for="enq-message"><span>How can we help?</span><textarea id="enq-message" name="message" rows="4" required></textarea></label>
+        <p class="lw-enq-status wide" role="status" aria-live="polite" tabindex="-1"></p>
         <button type="submit">Send enquiry</button>
         <p class="lw-enq-note wide"><span>We use your details only to reply to you and follow up.</span> <a href="privacy.html">Privacy Notice</a></p>
-        <p class="lw-enq-status wide" role="status" aria-live="polite" tabindex="-1"></p>
       </form>
     </div>
   </section>
@@ -561,6 +563,25 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
   if (!f) return;
   var status = f.querySelector('.lw-enq-status'), button = f.querySelector('button');
   function t(s) { return window.LW ? LW.t(s) : s; }
+  var fields = Array.prototype.slice.call(f.querySelectorAll('[required]'));
+  f.noValidate = true;
+  function mark(el, missing) {
+    el.classList.toggle('is-missing', missing);
+    if (missing) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid');
+  }
+  function clearMarks() { fields.forEach(function (el) { mark(el, false); }); }
+  function incomplete() {
+    var any = false;
+    fields.forEach(function (el) { var m = !el.value.trim(); mark(el, m); any = any || m; });
+    return any;
+  }
+  function onEdit(e) {
+    if (!e.target.classList.contains('is-missing') || !e.target.value.trim()) return;
+    mark(e.target, false);
+    if (!f.querySelector('.is-missing')) say('');
+  }
+  f.addEventListener('input', onEdit);
+  f.addEventListener('change', onEdit);
   function say(text, error) { status.textContent = text; status.classList.toggle('is-error', !!error); }
   document.addEventListener('click', function (e) {
     var a = e.target.closest('[data-enquiry]');
@@ -568,13 +589,22 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
     e.preventDefault();
     document.getElementById('enq-subject').value = a.getAttribute('data-enquiry');
     say('');
+    clearMarks();
     f.scrollIntoView({ block: 'start' });
     document.getElementById('enq-name').focus({ preventScroll: true });
   });
   f.addEventListener('submit', function (e) {
+    if (button.disabled) { e.preventDefault(); return; }
+    if (incomplete()) {
+      e.preventDefault();
+      say(t('All fields necessary'), true);
+      status.focus({ preventScroll: true });
+      return;
+    }
+    say('');
+    if (!f.reportValidity()) { e.preventDefault(); return; }
     if (!window.fetch || !window.FormData) return;
     e.preventDefault();
-    if (button.disabled) return;
     var data = new FormData(f);
     data.set('subject', 'Website enquiry: ' + data.get('Enquiry about'));
     data.append('Site language', document.documentElement.lang || 'en');
