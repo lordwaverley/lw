@@ -27,7 +27,7 @@ SCRIPT_KEYS = ['Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia East', 'Asia 
                'Choose a country from the country list to read its guide.', '{country} Country Guide',
                'Download the PDF guide to {country}',
                'The online guide could not be loaded. You can still download the PDF above.',
-               '{country} | Lord Waverley Country Guide', 'Language', 'Sending…',
+               '{country} | Lord Waverley Country Guide', 'Language', 'Menu', 'Close', 'Sending…',
                'Thank you. Your registration has been received.',
                'Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.']
 # English text deliberately left untranslated (names, article titles that link to English documents).
@@ -70,6 +70,7 @@ def head_block(page, lang, strings, codes):
     if codes and lang != 'en' and page in ('guide.html', 'country-insights.html'):
         lines.append('<script>window.LW_NAMES=%s;</script>' % json.dumps(country_names(lang, codes), ensure_ascii=False, separators=(',', ':')))
     lines.append('<script src="%sassets/i18n.js?v=%s"></script>' % (prefix, VERSION))
+    lines.append('<script src="%sassets/phone-menu.js?v=%s"></script>' % (prefix, MENU_VERSION))
     lines.append(HEAD_END)
     return '\n'.join(lines)
 
@@ -97,6 +98,7 @@ def country_codes():
 
 en = json.load(open(os.path.join(ROOT, 'i18n', 'en.json'), encoding='utf-8'))
 VERSION = hashlib.md5(read('assets/i18n.js').encode()).hexdigest()[:8]
+MENU_VERSION = hashlib.md5(read('assets/phone-menu.js').encode()).hexdigest()[:8]
 codes = country_codes()
 
 # English pages: refresh the language links and script in place.

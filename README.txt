@@ -89,3 +89,7 @@ SUPPLIER REGISTRATION (ON HOLD)
   * It currently posts to FormSubmit, which did not work reliably. The plan is to switch to
     Web3Forms (web3forms.com): get an access key for office@lordwaverley.com, then post to
     https://api.web3forms.com/submit with the access_key field.
+
+PHONE MENU
+  * On screens up to 820px wide, a single "Menu" button replaces the header links on every page.
+    It is added by assets/phone-menu.js; tools/build_i18n.py links that file from each page.
