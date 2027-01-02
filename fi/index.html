@@ -125,26 +125,23 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 <link rel="alternate" hreflang="x-default" href="https://www.lordwaverley.com/">
 <script>window.LW_STRINGS={"Europe": "Eurooppa", "Africa": "Afrikka", "Middle East": "Lähi-itä", "Eurasia": "Euraasia", "Asia East": "Itä-Aasia", "Asia South": "Etelä-Aasia", "Oceania": "Oseania", "North America": "Pohjois-Amerikka", "Latin America": "Latinalainen Amerikka", "Caribbean": "Karibia", "All regions": "Kaikki alueet", "Showing {n} of {total} country profiles": "Näytetään {n} / {total} maaprofiilia", "Showing all {n} pieces": "Näytetään kaikki {n} julkaisua", "Showing {n} of {total} pieces": "Näytetään {n} / {total} julkaisua", "Guide not found": "Opasta ei löytynyt", "Choose a country from the country list to read its guide.": "Valitse maa luettelosta, niin voit lukea sen oppaan.", "{country} Country Guide": "Maaopas: {country}", "Download the PDF guide to {country}": "Lataa PDF-opas: {country}", "The online guide could not be loaded. You can still download the PDF above.": "Verkko-opasta ei voitu ladata. Voit silti ladata PDF-tiedoston yltä.", "{country} | Lord Waverley Country Guide": "{country} | Lord Waverley, maaopas", "Language": "Kieli", "Menu": "Valikko", "Close": "Sulje", "Sending…": "Lähetetään…", "Thank you. Your registration has been received.": "Kiitos. Rekisteröintisi on vastaanotettu.", "Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.": "Rekisteröintiä ei valitettavasti voitu lähettää. Yritä uudelleen tai lähetä sähköpostia osoitteeseen office@lordwaverley.com."};</script>
 <script src="../assets/i18n.js?v=1477809c"></script>
-<script src="../assets/phone-menu.js?v=fb193056"></script>
+<link rel="stylesheet" href="../assets/header.css?v=a1bdaa22">
+<script src="../assets/phone-menu.js?v=fff2b2dc"></script>
 <!-- /i18n:head -->
 </head>
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; color: #1A2433; background: #F7F5F0; line-height: 1.6">
 
-  <header style="background: #0E1A2B; color: #FFFFFF">
-    <div style="max-width: 1240px; margin: 0 auto; padding: 22px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
-      <a href="#top" style="text-decoration: none; color: #FFFFFF; display: flex; flex-direction: column">
-        <span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 28px; font-weight: 700; letter-spacing: 0.08em; color: #DCCBA4"><span style="white-space: nowrap">LORD WAVERLEY<img src="../assets/images/hand-globe.svg" alt width="38" height="38" style="display: inline-block; vertical-align: middle; width: 38px; height: 38px; margin: -10px 0 -6px; margin-inline-start: 8px"></span></span>
-        <span style="font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: #DCCBA4">Kansainvälinen liiketoiminta- ja strategianeuvonta</span>
-      </a>
-      <nav aria-label="Päävalikko" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; font-size: 14px">
-        <a href="#advisory" style="color: #E6E9EE; text-decoration: none; padding: 10px 0">Neuvontapalvelut</a>
-        <a href="#insights" style="color: #E6E9EE; text-decoration: none; padding: 10px 0">Maaoppaat</a>
-        <a href="#priority-projects" style="color: #E6E9EE; text-decoration: none; padding: 10px 0">Ensisijaiset hankkeet</a>
-        <a href="#geopolitics" style="color: #E6E9EE; text-decoration: none; padding: 10px 0">Geopolitiikka</a>
-        <a href="articles-speeches.html" style="color: #E6E9EE; text-decoration: none; padding: 10px 0">Näkökulmia</a>
-        <a href="#about" style="color: #E6E9EE; text-decoration: none; padding: 10px 0">Tietoa</a>
-        <a href="#contact" style="background: #DCCBA4; color: #0E1A2B; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 2px">Yhteystiedot</a>
+  <header class="lw-header">
+    <div class="lw-header-bar">
+      <a class="lw-brand" href="#top"><b>LORD WAVERLEY<img src="../assets/images/hand-globe.svg" alt width="38" height="38"></b><small>Kansainvälinen liiketoiminta- ja strategianeuvonta</small></a>
+      <nav id="main-nav" class="lw-nav" aria-label="Päävalikko">
+        <a href="#advisory">Neuvonta</a>
+        <a href="#insights">Maaoppaat</a>
+        <a href="#priority-projects">Katsaukset</a>
+        <a href="articles-speeches.html">Näkökulmia</a>
+        <a href="#about">Tietoa</a>
+        <a class="lw-cta" href="#contact">Yhteystiedot</a>
       </nav>
     </div>
   </header>

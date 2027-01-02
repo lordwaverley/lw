@@ -1,0 +1,49 @@
+/* Site header, shared by every page. tools/build_i18n.py links this file from each page. */
+.lw-header{background:#0E1A2B;color:#FFFFFF;font-family:Inter,system-ui,sans-serif;line-height:1.6}
+.lw-header-bar{max-width:1240px;margin:0 auto;padding:14px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px}
+.lw-header .lw-brand{display:flex;flex-direction:column;text-decoration:none;color:#DCCBA4}
+.lw-brand b{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:700;letter-spacing:.08em;white-space:nowrap}
+.lw-brand img{display:inline-block;vertical-align:middle;width:38px;height:38px;margin:-10px 0 -6px;margin-inline-start:8px}
+.lw-brand small{font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.lw-nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px clamp(14px,2.4vw,34px);font-size:15px}
+.lw-nav a{color:#E6E9EE;text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}
+.lw-nav a:hover{color:#DCCBA4}
+.lw-nav a[aria-current=page]{color:#FFFFFF;border-bottom-color:#DCCBA4}
+.lw-nav .lw-cta,.lw-nav .lw-cta:hover{background:#DCCBA4;color:#0E1A2B;font-weight:600;padding:12px 20px;border:0;border-radius:2px}
+.lw-header a:focus-visible,.lw-header summary:focus-visible,.lw-menu-btn:focus-visible{outline:2px solid #FFFFFF;outline-offset:2px}
+.lw-menu-btn{display:none;font:600 15px Inter,system-ui,sans-serif;min-height:44px;padding:0 16px;border:1px solid #DCCBA4;border-radius:2px;background:transparent;color:#DCCBA4;cursor:pointer}
+
+/* Computers: one row that stays in view. phone-menu.js adds lw-compact when the row cannot fit. */
+.lw-js .lw-header-bar,.lw-js:not(.lw-compact) .lw-nav{flex-wrap:nowrap}
+.lw-js:not(.lw-compact) .lw-brand,.lw-js:not(.lw-compact) .lw-nav,.lw-js:not(.lw-compact) .lw-nav>*{flex:none}
+.lw-js:not(.lw-compact) .lw-nav>*{white-space:nowrap}
+html.lw-js:not(.lw-compact){scroll-padding-top:88px}
+.lw-js:not(.lw-compact) .lw-header{position:sticky;top:0;z-index:40;box-shadow:0 1px 0 #2C3D58}
+/* Longer languages and narrower windows: first a closer setting, then without the tagline. */
+.lw-tight .lw-nav{gap:4px 18px}
+.lw-tight .lw-brand small{font-size:10px;letter-spacing:.05em}
+.lw-tighter .lw-nav{gap:4px 14px;font-size:14px}
+.lw-tighter .lw-nav .lw-cta{padding:11px 14px}
+.lw-tighter .lw-header-bar{column-gap:20px}
+.lw-tighter .lw-brand b{font-size:25px}
+.lw-tighter .lw-brand small{display:none}
+@media print{.lw-js .lw-header{position:static!important}}
+
+/* Phones, and any window too narrow for the row: one Menu button. */
+.lw-compact .lw-header-bar{flex-wrap:wrap;padding:14px 20px;gap:0 12px}
+.lw-compact .lw-brand{flex:1 1 0;min-width:0}
+.lw-compact .lw-brand b{font-size:22px}
+.lw-compact .lw-brand img{width:30px;height:30px}
+.lw-compact .lw-brand small{font-size:10px;letter-spacing:.06em;line-height:1.4}
+.lw-compact .lw-menu-btn{display:block}
+.lw-compact .lw-nav{display:none;flex-basis:100%}
+.lw-compact .lw-nav.is-open{display:flex;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:0;margin-top:14px;font-size:17px}
+.lw-compact .lw-nav>a{padding:13px 0;border-top:1px solid #2C3D58;border-bottom:0}
+.lw-compact .lw-nav>a[aria-current=page]{color:#DCCBA4}
+.lw-compact .lw-nav .lw-cta{margin:10px 0 6px;padding:13px 20px;text-align:center;border:0}
+.lw-compact .lw-nav .lw-lang{border-top:1px solid #2C3D58;font-size:17px}
+.lw-compact .lw-nav .lw-lang summary{padding:13px 0}
+.lw-compact .lw-nav .lw-lang ul{position:static;transform:none!important;margin:0 0 12px;max-height:50vh;box-shadow:none}
+.lw-compact .lw-nav .lw-lang li a{padding:12px 18px}
+@media (max-width:420px){.lw-compact .lw-brand b{font-size:20px}.lw-menu-btn{font-size:14px;padding:0 12px}}
+@media (max-width:370px){.lw-compact .lw-header-bar{gap:0 8px}.lw-compact .lw-brand b{font-size:17px;letter-spacing:.04em}.lw-compact .lw-brand img{width:26px;height:26px;margin-inline-start:4px}.lw-menu-btn{font-size:13px;padding:0 9px}}

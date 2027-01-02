@@ -19,20 +19,7 @@ h1,h2,h3{margin:0}
 .btn-gold{background:var(--champagne);color:var(--navy)} .btn-gold:hover{color:var(--navy);background:#E6D9BC}
 .btn-ghost{border:1px solid #5A6B84;color:#fff;font-weight:500} .btn-ghost:hover{color:#fff;border-color:#fff}
 
-/* Header */
-.site-header{background:var(--navy);color:#fff}
-.site-header .wrap{padding-top:22px;padding-bottom:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px}
-.brand{text-decoration:none;color:#fff;display:flex;flex-direction:column}
-.brand:hover{color:#fff}
-.brand b{font-family:var(--serif);font-size:28px;font-weight:700;letter-spacing:.08em}
-.brand small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--champagne)}
-.nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;font-size:14px}
-.nav a{color:#E6E9EE;text-decoration:none;padding:10px 0}
-.nav a:hover,.nav a[aria-current=page]{color:#fff}
-.nav a[aria-current=page]{border-bottom:2px solid var(--champagne)}
-.nav .lang{display:flex;align-items:center;gap:6px}
-.nav .nav-cta{background:var(--champagne);color:var(--navy);font-weight:600;padding:12px 20px;border-radius:2px}
-.nav .nav-cta:hover{color:var(--navy)}
+/* Header styles are in header.css */
 
 /* Hero */
 .hero{border-top:1px solid #22314A}
@@ -131,7 +118,7 @@ h1,h2,h3{margin:0}
 /* Footer */
 .site-footer{background:var(--navy);color:#C7CFDA}
 .site-footer .wrap{padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;font-size:13px}
-.site-footer b{font-family:var(--serif);font-size:20px;color:#fff;letter-spacing:.08em;font-weight:600}
+.site-footer b{font-family:var(--serif);font-size:20px;color:var(--champagne);letter-spacing:.08em;font-weight:600}
 .site-footer .motto{color:var(--champagne);letter-spacing:.24em;text-transform:uppercase;font-size:12px}
 
 /* Country Insights page */
@@ -168,7 +155,7 @@ h1,h2,h3{margin:0}
 .guide-heading .eyebrow{margin-bottom:8px}
 .guide-heading h1{font-family:var(--serif);font-size:clamp(32px,5vw,48px);line-height:1.15}
 .guide-frame{display:block;width:100%;height:80vh;border:0;background:#f4f6f9}
-@media print{.guide-viewer .guide-toolbar,.guide-viewer .guide-heading,body:has(.guide-viewer)>.site-header,body:has(.guide-viewer)>.site-footer{display:none}}
+@media print{.guide-viewer .guide-toolbar,.guide-viewer .guide-heading,body:has(.guide-viewer)>.lw-header,body:has(.guide-viewer)>.site-footer{display:none}}
 .empty{margin:32px 0 0;font-size:16px;color:var(--muted)}
 [hidden]{display:none !important}
 

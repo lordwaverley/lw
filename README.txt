@@ -90,6 +90,9 @@ SUPPLIER REGISTRATION (ON HOLD)
     Web3Forms (web3forms.com): get an access key for office@lordwaverley.com, then post to
     https://api.web3forms.com/submit with the access_key field.
 
-PHONE MENU
-  * On screens up to 820px wide, a single "Menu" button replaces the header links on every page.
-    It is added by assets/phone-menu.js; tools/build_i18n.py links that file from each page.
+HEADER
+  * Every page has the same header: Advisory, Country Guides, Bulletins, Perspectives, About, Contact.
+    "Bulletins" opens Priority Projects on the home page, with the Geopolitics Bulletin directly below.
+    Styles are in assets/header.css. On computers the header stays in view while scrolling.
+  * Up to 820px wide, or wherever the links do not fit on one row in the page's language, a single
+    "Menu" button replaces them (assets/phone-menu.js). tools/build_i18n.py links both files.

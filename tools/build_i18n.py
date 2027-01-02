@@ -70,6 +70,7 @@ def head_block(page, lang, strings, codes):
     if codes and lang != 'en' and page in ('guide.html', 'country-insights.html'):
         lines.append('<script>window.LW_NAMES=%s;</script>' % json.dumps(country_names(lang, codes), ensure_ascii=False, separators=(',', ':')))
     lines.append('<script src="%sassets/i18n.js?v=%s"></script>' % (prefix, VERSION))
+    lines.append('<link rel="stylesheet" href="%sassets/header.css?v=%s">' % (prefix, HEADER_VERSION))
     lines.append('<script src="%sassets/phone-menu.js?v=%s"></script>' % (prefix, MENU_VERSION))
     lines.append(HEAD_END)
     return '\n'.join(lines)
@@ -98,6 +99,7 @@ def country_codes():
 
 en = json.load(open(os.path.join(ROOT, 'i18n', 'en.json'), encoding='utf-8'))
 VERSION = hashlib.md5(read('assets/i18n.js').encode()).hexdigest()[:8]
+HEADER_VERSION = hashlib.md5(read('assets/header.css').encode()).hexdigest()[:8]
 MENU_VERSION = hashlib.md5(read('assets/phone-menu.js').encode()).hexdigest()[:8]
 codes = country_codes()
 
