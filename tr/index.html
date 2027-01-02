@@ -78,6 +78,23 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-bul-card h3{overflow-wrap:anywhere}.lw-bul-card h3:lang(hy){font-size:24px;line-height:1.3}
 @media (max-width:820px){.lw-bul-in{padding:72px 24px}.lw-bul-grid{grid-template-columns:minmax(0,1fr);gap:20px}.lw-bul-card{padding:28px 22px}.lw-bul-act a{flex-basis:100%}}
 </style>
+<style>
+.lw-contact{max-width:1240px;margin:0 auto;padding:104px 24px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 64px;align-items:start}
+.lw-contact h2{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(36px,4.4vw,58px);line-height:1.05;color:#FFFFFF}
+.lw-contact>div p{margin:24px 0 0;font-size:17px;color:#E6E9EE}
+.lw-contact>div p a{color:#FFFFFF;display:inline-block;padding:8px 0}
+.lw-contact>div .lw-social{margin-top:4px;display:flex;gap:24px}
+@media (max-width:900px){.lw-contact{grid-template-columns:minmax(0,1fr);padding:72px 24px}}
+.lw-enq{background:#FFFFFF;color:#0E1A2B;padding:32px;border-top:4px solid #DCCBA4;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:0}
+.lw-enq label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.lw-enq .wide{grid-column:1/-1}
+.lw-enq input,.lw-enq select,.lw-enq textarea{width:100%;min-height:46px;font:400 16px Inter,system-ui,sans-serif;color:#0E1A2B;background:#FFFFFF;border:1px solid #8C8676;border-radius:2px;padding:10px 12px}
+.lw-enq :is(input,select,textarea):focus{outline:2px solid #7A5C2E;outline-offset:1px}
+.lw-enq button{justify-self:start;min-height:48px;padding:0 28px;border:0;border-radius:2px;background:#0E1A2B;color:#DCCBA4;font:600 16px Inter,system-ui,sans-serif;cursor:pointer}
+.lw-enq-note{margin:0;font-size:14px;color:#4A5568}
+.lw-enq-status{margin:0;font-size:15px;font-weight:600;color:#1F5E3A}.lw-enq-status:empty{display:none}.lw-enq-status.is-error{color:#9B2C2C}.lw-enq-status:focus{outline:none}.lw-enq button:disabled{opacity:.6;cursor:default}.lw-enq button:focus-visible{outline:2px solid #7A5C2E;outline-offset:2px}.lw-enq label{min-width:0;overflow-wrap:anywhere;justify-content:flex-end}
+@media (max-width:560px){.lw-enq{grid-template-columns:minmax(0,1fr);padding:24px 20px}.lw-enq button{justify-self:stretch}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -144,7 +161,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 <link rel="alternate" hreflang="lb" href="https://www.lordwaverley.com/lb/">
 <link rel="alternate" hreflang="mt" href="https://www.lordwaverley.com/mt/">
 <link rel="alternate" hreflang="x-default" href="https://www.lordwaverley.com/">
-<script>window.LW_STRINGS={"Europe": "Avrupa", "Africa": "Afrika", "Middle East": "Orta Doğu", "Eurasia": "Avrasya", "Asia East": "Doğu Asya", "Asia South": "Güney Asya", "Oceania": "Okyanusya", "North America": "Kuzey Amerika", "Latin America": "Latin Amerika", "Caribbean": "Karayipler", "All regions": "Tüm bölgeler", "Showing {n} of {total} country profiles": "{total} ülke profilinden {n} tanesi gösteriliyor", "Showing all {n} pieces": "{n} içeriğin tümü gösteriliyor", "Showing {n} of {total} pieces": "{total} içerikten {n} tanesi gösteriliyor", "Guide not found": "Rehber bulunamadı", "Choose a country from the country list to read its guide.": "Rehberini okumak için listeden bir ülke seçin.", "{country} Country Guide": "Ülke Rehberi: {country}", "Download the PDF guide to {country}": "PDF rehberi indir: {country}", "The online guide could not be loaded. You can still download the PDF above.": "Çevrimiçi rehber yüklenemedi. Yukarıdan PDF’yi yine de indirebilirsiniz.", "{country} | Lord Waverley Country Guide": "{country} | Lord Waverley Ülke Rehberi", "Language": "Dil", "Menu": "Menü", "Close": "Kapat", "Sending…": "Gönderiliyor…", "Thank you. Your registration has been received.": "Teşekkürler. Kaydınız alındı.", "Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.": "Kayıt gönderilemedi. Lütfen tekrar deneyin veya office@lordwaverley.com adresine yazın."};</script>
+<script>window.LW_STRINGS={"Europe": "Avrupa", "Africa": "Afrika", "Middle East": "Orta Doğu", "Eurasia": "Avrasya", "Asia East": "Doğu Asya", "Asia South": "Güney Asya", "Oceania": "Okyanusya", "North America": "Kuzey Amerika", "Latin America": "Latin Amerika", "Caribbean": "Karayipler", "All regions": "Tüm bölgeler", "Showing {n} of {total} country profiles": "{total} ülke profilinden {n} tanesi gösteriliyor", "Showing all {n} pieces": "{n} içeriğin tümü gösteriliyor", "Showing {n} of {total} pieces": "{total} içerikten {n} tanesi gösteriliyor", "Guide not found": "Rehber bulunamadı", "Choose a country from the country list to read its guide.": "Rehberini okumak için listeden bir ülke seçin.", "{country} Country Guide": "Ülke Rehberi: {country}", "Download the PDF guide to {country}": "PDF rehberi indir: {country}", "The online guide could not be loaded. You can still download the PDF above.": "Çevrimiçi rehber yüklenemedi. Yukarıdan PDF’yi yine de indirebilirsiniz.", "{country} | Lord Waverley Country Guide": "{country} | Lord Waverley Ülke Rehberi", "Language": "Dil", "Menu": "Menü", "Close": "Kapat", "Sending…": "Gönderiliyor…", "Thank you. Your registration has been received.": "Teşekkürler. Kaydınız alındı.", "Thank you. Your enquiry has been sent.": "Teşekkür ederiz. Talebiniz gönderildi.", "Sorry, your enquiry could not be sent. Please write to office@lordwaverley.com.": "Üzgünüz, talebiniz gönderilemedi. Lütfen office@lordwaverley.com adresine yazın.", "Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.": "Kayıt gönderilemedi. Lütfen tekrar deneyin veya office@lordwaverley.com adresine yazın."};</script>
 <script src="../assets/i18n.js?v=1477809c"></script>
 <link rel="stylesheet" href="../assets/header.css?v=e8cf9a89">
 <script src="../assets/phone-menu.js?v=fff2b2dc"></script>
@@ -208,33 +225,33 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         <div class="lw-svc-group">
           <h3>Pazara Giriş ve Yatırım</h3>
           <ul>
-            <li><div class="lw-svc-head"><h4>Pazara Giriş</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">İletişime geç</a></div><p>Fırsatları belirleme ve dünya genelinde pazara girişi destekleme, risk değerlendirmeleri, ortak bulma ve yerelleştirme stratejileri.</p></li>
-            <li><div class="lw-svc-head"><h4>Doğrudan Yatırım</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">İletişime geç</a></div><p>Yatırımcıları yeni pazarlarla tanıştırma ve hükümetlerle şirketlere yatırım çekme ve güvence altına alma konusunda destek.</p></li>
-            <li><div class="lw-svc-head"><h4>Serbest Ticaret Anlaşması İncelemesi</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">İletişime geç</a></div><p>Serbest ticaret anlaşması müzakerelerini inceleme, gümrük tarifesi etkilerini değerlendirme ve yeni pazara erişim fırsatlarını belirleme danışmanlığı.</p></li>
+            <li><div class="lw-svc-head"><h4>Pazara Giriş</h4><a class="lw-svc-link" data-enquiry="Market Entry" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">İletişime geç</a></div><p>Fırsatları belirleme ve dünya genelinde pazara girişi destekleme, risk değerlendirmeleri, ortak bulma ve yerelleştirme stratejileri.</p></li>
+            <li><div class="lw-svc-head"><h4>Doğrudan Yatırım</h4><a class="lw-svc-link" data-enquiry="Inward Investment" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">İletişime geç</a></div><p>Yatırımcıları yeni pazarlarla tanıştırma ve hükümetlerle şirketlere yatırım çekme ve güvence altına alma konusunda destek.</p></li>
+            <li><div class="lw-svc-head"><h4>Serbest Ticaret Anlaşması İncelemesi</h4><a class="lw-svc-link" data-enquiry="Free Trade Agreement Review" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">İletişime geç</a></div><p>Serbest ticaret anlaşması müzakerelerini inceleme, gümrük tarifesi etkilerini değerlendirme ve yeni pazara erişim fırsatlarını belirleme danışmanlığı.</p></li>
           </ul>
         </div>
         <div class="lw-svc-group">
           <h3>Temsil ve Tanıştırmalar</h3>
           <ul>
-            <li><div class="lw-svc-head"><h4>Temsil</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">İletişime geç</a></div><p>Şirketler adına pazarda özel bir varlık olarak, çıkarlarını ortaklar, distribütörler ve müşteriler nezdinde temsil etme.</p></li>
-            <li><div class="lw-svc-head"><h4>Stratejik Tanıştırmalar</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">İletişime geç</a></div><p>Ortaklık ve iş birliği kurmak için önemli kurumsal ve özel sektör paydaşlarıyla tanışmaları kolaylaştırma.</p></li>
-            <li><div class="lw-svc-head"><h4>Üst Düzey Ticaret Heyetleri</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">İletişime geç</a></div><p>Lojistik koordinasyon dahil, yetkililer, iş dünyası liderleri ve yatırımcılarla üst düzey görüşmeler sağlayan programlar.</p></li>
-            <li><div class="lw-svc-head"><h4>Konferans katılımı</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20Attendance">İletişime geç</a></div><p>Müşteriler adına önemli uluslararası konferanslara katılarak bağlantı kurma, gerektiğinde konuşma yapma ve etkinlik hakkında kapsamlı bir bilgilendirme sunma.</p></li>
+            <li><div class="lw-svc-head"><h4>Temsil</h4><a class="lw-svc-link" data-enquiry="Representation" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">İletişime geç</a></div><p>Şirketler adına pazarda özel bir varlık olarak, çıkarlarını ortaklar, distribütörler ve müşteriler nezdinde temsil etme.</p></li>
+            <li><div class="lw-svc-head"><h4>Stratejik Tanıştırmalar</h4><a class="lw-svc-link" data-enquiry="Strategic Introductions" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">İletişime geç</a></div><p>Ortaklık ve iş birliği kurmak için önemli kurumsal ve özel sektör paydaşlarıyla tanışmaları kolaylaştırma.</p></li>
+            <li><div class="lw-svc-head"><h4>Üst Düzey Ticaret Heyetleri</h4><a class="lw-svc-link" data-enquiry="Executive Trade Missions" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">İletişime geç</a></div><p>Lojistik koordinasyon dahil, yetkililer, iş dünyası liderleri ve yatırımcılarla üst düzey görüşmeler sağlayan programlar.</p></li>
+            <li><div class="lw-svc-head"><h4>Konferans katılımı</h4><a class="lw-svc-link" data-enquiry="Conference Attendance" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20Attendance">İletişime geç</a></div><p>Müşteriler adına önemli uluslararası konferanslara katılarak bağlantı kurma, gerektiğinde konuşma yapma ve etkinlik hakkında kapsamlı bir bilgilendirme sunma.</p></li>
           </ul>
         </div>
         <div class="lw-svc-group">
           <h3>Politika ve Jeopolitik</h3>
           <ul>
-            <li><div class="lw-svc-head"><h4>Jeopolitik Risk</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">İletişime geç</a></div><p>Yönetim kurulları ve üst düzey yöneticiler için riskleri ve yeni gelişmeleri belirleyen ülke ve bölge brifingleri.</p></li>
-            <li><div class="lw-svc-head"><h4>Hükümet, Parlamento ve Çok Taraflı Kuruluşlar</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">İletişime geç</a></div><p>Medya istihbaratı ve makale yazımıyla desteklenen ulusal ve bölgesel gelişmelerin izlenmesi ve analizi.</p></li>
-            <li><div class="lw-svc-head"><h4>Makale Yazımı</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20Writing">İletişime geç</a></div><p>Ulusal ve bölgesel jeostratejik gelişmelerin, siyasi ortamların analizi, yanıt yazıları ve ticaretle ilgili tüm konular.</p></li>
+            <li><div class="lw-svc-head"><h4>Jeopolitik Risk</h4><a class="lw-svc-link" data-enquiry="Geopolitical Risk" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">İletişime geç</a></div><p>Yönetim kurulları ve üst düzey yöneticiler için riskleri ve yeni gelişmeleri belirleyen ülke ve bölge brifingleri.</p></li>
+            <li><div class="lw-svc-head"><h4>Hükümet, Parlamento ve Çok Taraflı Kuruluşlar</h4><a class="lw-svc-link" data-enquiry="Government, Parliamentary &amp; Multilateral" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">İletişime geç</a></div><p>Medya istihbaratı ve makale yazımıyla desteklenen ulusal ve bölgesel gelişmelerin izlenmesi ve analizi.</p></li>
+            <li><div class="lw-svc-head"><h4>Makale Yazımı</h4><a class="lw-svc-link" data-enquiry="Article Writing" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20Writing">İletişime geç</a></div><p>Ulusal ve bölgesel jeostratejik gelişmelerin, siyasi ortamların analizi, yanıt yazıları ve ticaretle ilgili tüm konular.</p></li>
           </ul>
         </div>
         <div class="lw-svc-group">
           <h3>Projeler ve Sürdürülebilir Kalkınma</h3>
           <ul>
-            <li><div class="lw-svc-head"><h4>Proje Uygulama</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20Implementation">İletişime geç</a></div><p>Paydaş katılımı, hükümetlerle irtibat, ortak ve finansman tanıştırmaları ve sahada koordinasyonla fikirden teslimata.</p></li>
-            <li><div class="lw-svc-head"><h4>Sürdürülebilir Kalkınma</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">İletişime geç</a></div><p>BM Sürdürülebilir Kalkınma Amaçları (SKA) için 2030 sonrası gündemi şekillendirme ve ESG ile KSS çerçeveleri geliştirme.</p></li>
+            <li><div class="lw-svc-head"><h4>Proje Uygulama</h4><a class="lw-svc-link" data-enquiry="Project Implementation" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20Implementation">İletişime geç</a></div><p>Paydaş katılımı, hükümetlerle irtibat, ortak ve finansman tanıştırmaları ve sahada koordinasyonla fikirden teslimata.</p></li>
+            <li><div class="lw-svc-head"><h4>Sürdürülebilir Kalkınma</h4><a class="lw-svc-link" data-enquiry="Sustainable Development" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">İletişime geç</a></div><p>BM Sürdürülebilir Kalkınma Amaçları (SKA) için 2030 sonrası gündemi şekillendirme ve ESG ile KSS çerçeveleri geliştirme.</p></li>
           </ul>
         </div>
       </div>
@@ -322,12 +339,12 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         <article class="lw-bul-card" id="priority-projects">
           <h3>Öncelikli Projeler</h3>
           <p>Harekete geçmeye hazır şirketler ve yatırımcılar için belirlenip değerlendirilmiş, kamu özel iş birliği (KÖİ) fırsatları dahil seçkin ticaret ve yatırım projeleri.</p>
-          <div class="lw-bul-act"><a href="mailto:office@lordwaverley.com?subject=Priority%20Projects%3A%20country%20bulletin%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Öncelikli Projeleri isteyin</a><a href="mailto:office@lordwaverley.com?subject=PPP%20opportunities%3A%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">KÖİ fırsatlarını isteyin</a></div>
+          <div class="lw-bul-act"><a data-enquiry="Request Priority Projects" href="mailto:office@lordwaverley.com?subject=Priority%20Projects%3A%20country%20bulletin%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Öncelikli Projeleri isteyin</a><a data-enquiry="Request PPP opportunities" href="mailto:office@lordwaverley.com?subject=PPP%20opportunities%3A%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">KÖİ fırsatlarını isteyin</a></div>
         </article>
         <article class="lw-bul-card" id="geopolitics">
           <h3>Jeopolitik</h3>
           <p>Her pazarı şekillendiren siyasi, güvenlik ve ekonomik gelişmelerin yönetim kurulları, yatırımcılar ve hükümetler için hazırlanmış bağımsız analizi.</p>
-          <div class="lw-bul-act"><a href="mailto:office@lordwaverley.com?subject=Geopolitics%3A%20country%20bulletin%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Ülke Jeopolitik bültenini isteyin</a></div>
+          <div class="lw-bul-act"><a data-enquiry="Request a Geopolitics bulletin" href="mailto:office@lordwaverley.com?subject=Geopolitics%3A%20country%20bulletin%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Ülke Jeopolitik bültenini isteyin</a></div>
         </article>
       </div>
       <p class="lw-bul-mail">Veya e-posta gönderin: <a href="mailto:office@lordwaverley.com?subject=Bulletin%20request">office@lordwaverley.com</a></p>
@@ -387,17 +404,45 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
   <p style="text-align:center;margin:0;padding:0 24px 64px"><a href="articles-speeches.html">Tüm Görüşleri görüntüle →</a></p>
 
   <section id="contact" style="background: #2F4B57; color: #FFFFFF">
-    <div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: center">
-      <h2 style="flex: 1 1 480px; min-width: 0; margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: clamp(36px, 4.4vw, 58px); line-height: 1.05; color: #FFFFFF">Bir sonraki pazarınız hakkında konuşalım.</h2>
-      <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-        <a href="mailto:office@lordwaverley.com" style="background: #DCCBA4; color: #0E1A2B; text-decoration: none; font-weight: 600; padding: 18px 24px; border-radius: 2px; display: flex; justify-content: space-between; align-items: center">office@lordwaverley.com
-          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-        </a>
-        <div style="display: flex; gap: 12px">
-          <a href="https://uk.linkedin.com/in/lordwaverley" style="flex: 1; text-align: center; border: 1px solid #8FAAB4; color: #FFFFFF; text-decoration: none; padding: 14px; border-radius: 2px; font-weight: 500">LinkedIn</a>
-          <a href="https://x.com/LordWaverley" style="flex: 1; text-align: center; border: 1px solid #8FAAB4; color: #FFFFFF; text-decoration: none; padding: 14px; border-radius: 2px; font-weight: 500">X</a>
-        </div>
+    <div class="lw-contact">
+      <div>
+        <h2>Bir sonraki pazarınız hakkında konuşalım.</h2>
+        <p>Veya e-posta gönderin: <a href="mailto:office@lordwaverley.com">office@lordwaverley.com</a></p>
+        <p class="lw-social"><a href="https://uk.linkedin.com/in/lordwaverley">LinkedIn</a> <a href="https://x.com/LordWaverley">X</a></p>
       </div>
+      <form id="enquiry" class="lw-enq" method="post" action="https://api.web3forms.com/submit">
+        <input type="hidden" name="access_key" value="03c743aa-1861-477c-9322-6c7d07f3ca37">
+        <input type="hidden" name="subject" value="Website enquiry">
+        <input type="hidden" name="from_name" value="Lord Waverley website">
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <label for="enq-name"><span>Ad Soyad</span><input id="enq-name" name="name" required autocomplete="name"></label>
+        <label for="enq-org"><span>Kuruluş</span><input id="enq-org" name="Organisation" required autocomplete="organization"></label>
+        <label for="enq-email"><span>E-posta</span><input id="enq-email" name="email" type="email" required autocomplete="email"></label>
+        <label for="enq-country"><span>İlgilenilen ülke</span><input id="enq-country" name="Country of interest" required></label>
+        <label class="wide" for="enq-subject"><span>Konu</span><select id="enq-subject" name="Enquiry about" required>
+          <option value=""></option>
+          <option value="Market Entry">Pazara Giriş</option>
+          <option value="Inward Investment">Doğrudan Yatırım</option>
+          <option value="Free Trade Agreement Review">Serbest Ticaret Anlaşması İncelemesi</option>
+          <option value="Representation">Temsil</option>
+          <option value="Strategic Introductions">Stratejik Tanıştırmalar</option>
+          <option value="Executive Trade Missions">Üst Düzey Ticaret Heyetleri</option>
+          <option value="Conference Attendance">Konferans katılımı</option>
+          <option value="Geopolitical Risk">Jeopolitik Risk</option>
+          <option value="Government, Parliamentary &amp; Multilateral">Hükümet, Parlamento ve Çok Taraflı Kuruluşlar</option>
+          <option value="Article Writing">Makale Yazımı</option>
+          <option value="Project Implementation">Proje Uygulama</option>
+          <option value="Sustainable Development">Sürdürülebilir Kalkınma</option>
+          <option value="Request Priority Projects">Öncelikli Projeleri isteyin</option>
+          <option value="Request PPP opportunities">KÖİ fırsatlarını isteyin</option>
+          <option value="Request a Geopolitics bulletin">Ülke Jeopolitik bültenini isteyin</option>
+          <option value="Other">Diğer</option>
+        </select></label>
+        <label class="wide" for="enq-message"><span>Size nasıl yardımcı olabiliriz?</span><textarea id="enq-message" name="message" rows="4" required></textarea></label>
+        <button type="submit">Talebi gönder</button>
+        <p class="lw-enq-note wide"><span>Bilgilerinizi yalnızca size yanıt vermek ve talebinizi takip etmek için kullanırız.</span> <a href="privacy.html">Gizlilik Bildirimi</a></p>
+        <p class="lw-enq-status wide" role="status" aria-live="polite" tabindex="-1"></p>
+      </form>
     </div>
   </section>
 
@@ -505,6 +550,41 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         }
       })
       .catch(function () { clearTimeout(timer); plainSubmit(); });
+  });
+})();
+</script>
+<script>
+/* Enquiry form (Web3Forms). Connect and Request buttons open it with the subject chosen;
+   without JavaScript they open an email and the form posts directly. */
+(function () {
+  var f = document.getElementById('enquiry');
+  if (!f) return;
+  var status = f.querySelector('.lw-enq-status'), button = f.querySelector('button');
+  function t(s) { return window.LW ? LW.t(s) : s; }
+  function say(text, error) { status.textContent = text; status.classList.toggle('is-error', !!error); }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('[data-enquiry]');
+    if (!a) return;
+    e.preventDefault();
+    document.getElementById('enq-subject').value = a.getAttribute('data-enquiry');
+    say('');
+    f.scrollIntoView({ block: 'start' });
+    document.getElementById('enq-name').focus({ preventScroll: true });
+  });
+  f.addEventListener('submit', function (e) {
+    if (!window.fetch || !window.FormData) return;
+    e.preventDefault();
+    if (button.disabled) return;
+    var data = new FormData(f);
+    data.set('subject', 'Website enquiry: ' + data.get('Enquiry about'));
+    data.append('Site language', document.documentElement.lang || 'en');
+    button.disabled = true;
+    say(t('Sending…'));
+    fetch(f.action, { method: 'POST', headers: { Accept: 'application/json' }, body: data })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.success) throw new Error('not sent'); }); })
+      .then(function () { f.reset(); say(t('Thank you. Your enquiry has been sent.')); })
+      .catch(function () { say(t('Sorry, your enquiry could not be sent. Please write to office@lordwaverley.com.'), true); })
+      .then(function () { button.disabled = false; status.focus({ preventScroll: true }); });
   });
 })();
 </script>

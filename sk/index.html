@@ -78,6 +78,23 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-bul-card h3{overflow-wrap:anywhere}.lw-bul-card h3:lang(hy){font-size:24px;line-height:1.3}
 @media (max-width:820px){.lw-bul-in{padding:72px 24px}.lw-bul-grid{grid-template-columns:minmax(0,1fr);gap:20px}.lw-bul-card{padding:28px 22px}.lw-bul-act a{flex-basis:100%}}
 </style>
+<style>
+.lw-contact{max-width:1240px;margin:0 auto;padding:104px 24px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 64px;align-items:start}
+.lw-contact h2{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(36px,4.4vw,58px);line-height:1.05;color:#FFFFFF}
+.lw-contact>div p{margin:24px 0 0;font-size:17px;color:#E6E9EE}
+.lw-contact>div p a{color:#FFFFFF;display:inline-block;padding:8px 0}
+.lw-contact>div .lw-social{margin-top:4px;display:flex;gap:24px}
+@media (max-width:900px){.lw-contact{grid-template-columns:minmax(0,1fr);padding:72px 24px}}
+.lw-enq{background:#FFFFFF;color:#0E1A2B;padding:32px;border-top:4px solid #DCCBA4;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:0}
+.lw-enq label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.lw-enq .wide{grid-column:1/-1}
+.lw-enq input,.lw-enq select,.lw-enq textarea{width:100%;min-height:46px;font:400 16px Inter,system-ui,sans-serif;color:#0E1A2B;background:#FFFFFF;border:1px solid #8C8676;border-radius:2px;padding:10px 12px}
+.lw-enq :is(input,select,textarea):focus{outline:2px solid #7A5C2E;outline-offset:1px}
+.lw-enq button{justify-self:start;min-height:48px;padding:0 28px;border:0;border-radius:2px;background:#0E1A2B;color:#DCCBA4;font:600 16px Inter,system-ui,sans-serif;cursor:pointer}
+.lw-enq-note{margin:0;font-size:14px;color:#4A5568}
+.lw-enq-status{margin:0;font-size:15px;font-weight:600;color:#1F5E3A}.lw-enq-status:empty{display:none}.lw-enq-status.is-error{color:#9B2C2C}.lw-enq-status:focus{outline:none}.lw-enq button:disabled{opacity:.6;cursor:default}.lw-enq button:focus-visible{outline:2px solid #7A5C2E;outline-offset:2px}.lw-enq label{min-width:0;overflow-wrap:anywhere;justify-content:flex-end}
+@media (max-width:560px){.lw-enq{grid-template-columns:minmax(0,1fr);padding:24px 20px}.lw-enq button{justify-self:stretch}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -144,7 +161,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 <link rel="alternate" hreflang="lb" href="https://www.lordwaverley.com/lb/">
 <link rel="alternate" hreflang="mt" href="https://www.lordwaverley.com/mt/">
 <link rel="alternate" hreflang="x-default" href="https://www.lordwaverley.com/">
-<script>window.LW_STRINGS={"Europe": "Európa", "Africa": "Afrika", "Middle East": "Blízky východ", "Eurasia": "Eurázia", "Asia East": "Východná Ázia", "Asia South": "Južná Ázia", "Oceania": "Oceánia", "North America": "Severná Amerika", "Latin America": "Latinská Amerika", "Caribbean": "Karibik", "All regions": "Všetky regióny", "Showing {n} of {total} country profiles": "Zobrazené profily krajín: {n} z {total}", "Showing all {n} pieces": "Zobrazené všetky príspevky: {n}", "Showing {n} of {total} pieces": "Zobrazené príspevky: {n} z {total}", "Guide not found": "Sprievodca sa nenašiel", "Choose a country from the country list to read its guide.": "Vyberte krajinu zo zoznamu a prečítajte si jej sprievodcu.", "{country} Country Guide": "Sprievodca krajinou: {country}", "Download the PDF guide to {country}": "Stiahnuť sprievodcu v PDF: {country}", "The online guide could not be loaded. You can still download the PDF above.": "Online sprievodcu sa nepodarilo načítať. PDF si môžete stále stiahnuť vyššie.", "{country} | Lord Waverley Country Guide": "{country} | Sprievodca krajinou, Lord Waverley", "Language": "Jazyk", "Menu": "Menu", "Close": "Zavrieť", "Sending…": "Odosiela sa…", "Thank you. Your registration has been received.": "Ďakujeme. Vašu registráciu sme prijali.", "Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.": "Registráciu sa, žiaľ, nepodarilo odoslať. Skúste to znova alebo napíšte na office@lordwaverley.com."};</script>
+<script>window.LW_STRINGS={"Europe": "Európa", "Africa": "Afrika", "Middle East": "Blízky východ", "Eurasia": "Eurázia", "Asia East": "Východná Ázia", "Asia South": "Južná Ázia", "Oceania": "Oceánia", "North America": "Severná Amerika", "Latin America": "Latinská Amerika", "Caribbean": "Karibik", "All regions": "Všetky regióny", "Showing {n} of {total} country profiles": "Zobrazené profily krajín: {n} z {total}", "Showing all {n} pieces": "Zobrazené všetky príspevky: {n}", "Showing {n} of {total} pieces": "Zobrazené príspevky: {n} z {total}", "Guide not found": "Sprievodca sa nenašiel", "Choose a country from the country list to read its guide.": "Vyberte krajinu zo zoznamu a prečítajte si jej sprievodcu.", "{country} Country Guide": "Sprievodca krajinou: {country}", "Download the PDF guide to {country}": "Stiahnuť sprievodcu v PDF: {country}", "The online guide could not be loaded. You can still download the PDF above.": "Online sprievodcu sa nepodarilo načítať. PDF si môžete stále stiahnuť vyššie.", "{country} | Lord Waverley Country Guide": "{country} | Sprievodca krajinou, Lord Waverley", "Language": "Jazyk", "Menu": "Menu", "Close": "Zavrieť", "Sending…": "Odosiela sa…", "Thank you. Your registration has been received.": "Ďakujeme. Vašu registráciu sme prijali.", "Thank you. Your enquiry has been sent.": "Ďakujeme. Váš dopyt bol odoslaný.", "Sorry, your enquiry could not be sent. Please write to office@lordwaverley.com.": "Ľutujeme, váš dopyt sa nepodarilo odoslať. Napíšte, prosím, na office@lordwaverley.com.", "Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.": "Registráciu sa, žiaľ, nepodarilo odoslať. Skúste to znova alebo napíšte na office@lordwaverley.com."};</script>
 <script src="../assets/i18n.js?v=1477809c"></script>
 <link rel="stylesheet" href="../assets/header.css?v=e8cf9a89">
 <script src="../assets/phone-menu.js?v=fff2b2dc"></script>
@@ -208,33 +225,33 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         <div class="lw-svc-group">
           <h3>Vstup na trh a investície</h3>
           <ul>
-            <li><div class="lw-svc-head"><h4>Vstup na trh</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Kontaktovať</a></div><p>Vyhľadávanie príležitostí a podpora vstupu na trhy po celom svete, posúdenie rizík, hľadanie partnerov a lokalizačné stratégie.</p></li>
-            <li><div class="lw-svc-head"><h4>Zahraničné investície</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Kontaktovať</a></div><p>Uvádzanie investorov na nové trhy a pomoc vládam a firmám pri získavaní a zabezpečovaní zahraničných investícií.</p></li>
-            <li><div class="lw-svc-head"><h4>Posúdenie dohôd o voľnom obchode</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Kontaktovať</a></div><p>Poradenstvo pri posudzovaní rokovaní o dohodách o voľnom obchode, hodnotení dosahov ciel a hľadaní nových príležitostí prístupu na trh.</p></li>
+            <li><div class="lw-svc-head"><h4>Vstup na trh</h4><a class="lw-svc-link" data-enquiry="Market Entry" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Kontaktovať</a></div><p>Vyhľadávanie príležitostí a podpora vstupu na trhy po celom svete, posúdenie rizík, hľadanie partnerov a lokalizačné stratégie.</p></li>
+            <li><div class="lw-svc-head"><h4>Zahraničné investície</h4><a class="lw-svc-link" data-enquiry="Inward Investment" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Kontaktovať</a></div><p>Uvádzanie investorov na nové trhy a pomoc vládam a firmám pri získavaní a zabezpečovaní zahraničných investícií.</p></li>
+            <li><div class="lw-svc-head"><h4>Posúdenie dohôd o voľnom obchode</h4><a class="lw-svc-link" data-enquiry="Free Trade Agreement Review" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Kontaktovať</a></div><p>Poradenstvo pri posudzovaní rokovaní o dohodách o voľnom obchode, hodnotení dosahov ciel a hľadaní nových príležitostí prístupu na trh.</p></li>
           </ul>
         </div>
         <div class="lw-svc-group">
           <h3>Zastupovanie a kontakty</h3>
           <ul>
-            <li><div class="lw-svc-head"><h4>Zastupovanie</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Kontaktovať</a></div><p>Stále zastúpenie firiem priamo na trhu a obhajovanie ich záujmov u partnerov, distribútorov a klientov.</p></li>
-            <li><div class="lw-svc-head"><h4>Strategické kontakty</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Kontaktovať</a></div><p>Sprostredkovanie kontaktov s kľúčovými inštitucionálnymi a firemnými partnermi s cieľom budovať partnerstvá a spoluprácu.</p></li>
-            <li><div class="lw-svc-head"><h4>Obchodné misie na vysokej úrovni</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Kontaktovať</a></div><p>Programy sprostredkúvajúce rokovania na vysokej úrovni s úradníkmi, vedúcimi predstaviteľmi firiem a investormi vrátane logistickej koordinácie.</p></li>
-            <li><div class="lw-svc-head"><h4>Účasť na konferenciách</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20Attendance">Kontaktovať</a></div><p>Účasť na významných medzinárodných konferenciách v mene klientov: nadväzovanie kontaktov, vystúpenia podľa potreby a úplná správa o priebehu.</p></li>
+            <li><div class="lw-svc-head"><h4>Zastupovanie</h4><a class="lw-svc-link" data-enquiry="Representation" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Kontaktovať</a></div><p>Stále zastúpenie firiem priamo na trhu a obhajovanie ich záujmov u partnerov, distribútorov a klientov.</p></li>
+            <li><div class="lw-svc-head"><h4>Strategické kontakty</h4><a class="lw-svc-link" data-enquiry="Strategic Introductions" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Kontaktovať</a></div><p>Sprostredkovanie kontaktov s kľúčovými inštitucionálnymi a firemnými partnermi s cieľom budovať partnerstvá a spoluprácu.</p></li>
+            <li><div class="lw-svc-head"><h4>Obchodné misie na vysokej úrovni</h4><a class="lw-svc-link" data-enquiry="Executive Trade Missions" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Kontaktovať</a></div><p>Programy sprostredkúvajúce rokovania na vysokej úrovni s úradníkmi, vedúcimi predstaviteľmi firiem a investormi vrátane logistickej koordinácie.</p></li>
+            <li><div class="lw-svc-head"><h4>Účasť na konferenciách</h4><a class="lw-svc-link" data-enquiry="Conference Attendance" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20Attendance">Kontaktovať</a></div><p>Účasť na významných medzinárodných konferenciách v mene klientov: nadväzovanie kontaktov, vystúpenia podľa potreby a úplná správa o priebehu.</p></li>
           </ul>
         </div>
         <div class="lw-svc-group">
           <h3>Politika a geopolitika</h3>
           <ul>
-            <li><div class="lw-svc-head"><h4>Geopolitické riziko</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Kontaktovať</a></div><p>Prehľady o krajinách a regiónoch pre predstavenstvá a vrcholové vedenie, ktoré upozorňujú na riziká a nový vývoj.</p></li>
-            <li><div class="lw-svc-head"><h4>Vládne, parlamentné a multilaterálne záležitosti</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Kontaktovať</a></div><p>Sledovanie a analýza štátneho a regionálneho vývoja, podporené analýzou médií a písaním článkov.</p></li>
-            <li><div class="lw-svc-head"><h4>Písanie článkov</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20Writing">Kontaktovať</a></div><p>Analýza národného a regionálneho geostrategického vývoja, politického prostredia, polemík a všetkých záležitostí súvisiacich s obchodom.</p></li>
+            <li><div class="lw-svc-head"><h4>Geopolitické riziko</h4><a class="lw-svc-link" data-enquiry="Geopolitical Risk" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Kontaktovať</a></div><p>Prehľady o krajinách a regiónoch pre predstavenstvá a vrcholové vedenie, ktoré upozorňujú na riziká a nový vývoj.</p></li>
+            <li><div class="lw-svc-head"><h4>Vládne, parlamentné a multilaterálne záležitosti</h4><a class="lw-svc-link" data-enquiry="Government, Parliamentary &amp; Multilateral" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Kontaktovať</a></div><p>Sledovanie a analýza štátneho a regionálneho vývoja, podporené analýzou médií a písaním článkov.</p></li>
+            <li><div class="lw-svc-head"><h4>Písanie článkov</h4><a class="lw-svc-link" data-enquiry="Article Writing" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20Writing">Kontaktovať</a></div><p>Analýza národného a regionálneho geostrategického vývoja, politického prostredia, polemík a všetkých záležitostí súvisiacich s obchodom.</p></li>
           </ul>
         </div>
         <div class="lw-svc-group">
           <h3>Projekty a udržateľný rozvoj</h3>
           <ul>
-            <li><div class="lw-svc-head"><h4>Realizácia projektov</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20Implementation">Kontaktovať</a></div><p>Od koncepcie po realizáciu: zapojenie zainteresovaných strán, rokovania s vládou, predstavenie partnerom a financujúcim subjektom a koordinácia na mieste.</p></li>
-            <li><div class="lw-svc-head"><h4>Udržateľný rozvoj</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Kontaktovať</a></div><p>Formovanie agendy cieľov udržateľného rozvoja OSN (SDG) po roku 2030 a tvorba rámcov ESG a CSR.</p></li>
+            <li><div class="lw-svc-head"><h4>Realizácia projektov</h4><a class="lw-svc-link" data-enquiry="Project Implementation" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20Implementation">Kontaktovať</a></div><p>Od koncepcie po realizáciu: zapojenie zainteresovaných strán, rokovania s vládou, predstavenie partnerom a financujúcim subjektom a koordinácia na mieste.</p></li>
+            <li><div class="lw-svc-head"><h4>Udržateľný rozvoj</h4><a class="lw-svc-link" data-enquiry="Sustainable Development" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Kontaktovať</a></div><p>Formovanie agendy cieľov udržateľného rozvoja OSN (SDG) po roku 2030 a tvorba rámcov ESG a CSR.</p></li>
           </ul>
         </div>
       </div>
@@ -322,12 +339,12 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         <article class="lw-bul-card" id="priority-projects">
           <h3>Prioritné projekty</h3>
           <p>Vybrané obchodné a investičné projekty vrátane príležitostí partnerstva verejného a súkromného sektora (PPP), vyhľadané a posúdené pre firmy a investorov pripravených konať.</p>
-          <div class="lw-bul-act"><a href="mailto:office@lordwaverley.com?subject=Priority%20Projects%3A%20country%20bulletin%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Vyžiadať prioritné projekty</a><a href="mailto:office@lordwaverley.com?subject=PPP%20opportunities%3A%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Vyžiadať príležitosti PPP</a></div>
+          <div class="lw-bul-act"><a data-enquiry="Request Priority Projects" href="mailto:office@lordwaverley.com?subject=Priority%20Projects%3A%20country%20bulletin%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Vyžiadať prioritné projekty</a><a data-enquiry="Request PPP opportunities" href="mailto:office@lordwaverley.com?subject=PPP%20opportunities%3A%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Vyžiadať príležitosti PPP</a></div>
         </article>
         <article class="lw-bul-card" id="geopolitics">
           <h3>Geopolitika</h3>
           <p>Nezávislá analýza politického, bezpečnostného a ekonomického vývoja, ktorý formuje každý trh, určená predstavenstvám, investorom a vládam.</p>
-          <div class="lw-bul-act"><a href="mailto:office@lordwaverley.com?subject=Geopolitics%3A%20country%20bulletin%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Vyžiadať geopolitický bulletin o krajine</a></div>
+          <div class="lw-bul-act"><a data-enquiry="Request a Geopolitics bulletin" href="mailto:office@lordwaverley.com?subject=Geopolitics%3A%20country%20bulletin%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Vyžiadať geopolitický bulletin o krajine</a></div>
         </article>
       </div>
       <p class="lw-bul-mail">Alebo napíšte na <a href="mailto:office@lordwaverley.com?subject=Bulletin%20request">office@lordwaverley.com</a></p>
@@ -387,17 +404,45 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
   <p style="text-align:center;margin:0;padding:0 24px 64px"><a href="articles-speeches.html">Zobraziť všetky perspektívy →</a></p>
 
   <section id="contact" style="background: #2F4B57; color: #FFFFFF">
-    <div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: center">
-      <h2 style="flex: 1 1 480px; min-width: 0; margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: clamp(36px, 4.4vw, 58px); line-height: 1.05; color: #FFFFFF">Začnime rozhovor o vašom ďalšom trhu.</h2>
-      <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-        <a href="mailto:office@lordwaverley.com" style="background: #DCCBA4; color: #0E1A2B; text-decoration: none; font-weight: 600; padding: 18px 24px; border-radius: 2px; display: flex; justify-content: space-between; align-items: center">office@lordwaverley.com
-          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-        </a>
-        <div style="display: flex; gap: 12px">
-          <a href="https://uk.linkedin.com/in/lordwaverley" style="flex: 1; text-align: center; border: 1px solid #8FAAB4; color: #FFFFFF; text-decoration: none; padding: 14px; border-radius: 2px; font-weight: 500">LinkedIn</a>
-          <a href="https://x.com/LordWaverley" style="flex: 1; text-align: center; border: 1px solid #8FAAB4; color: #FFFFFF; text-decoration: none; padding: 14px; border-radius: 2px; font-weight: 500">X</a>
-        </div>
+    <div class="lw-contact">
+      <div>
+        <h2>Začnime rozhovor o vašom ďalšom trhu.</h2>
+        <p>Alebo napíšte na <a href="mailto:office@lordwaverley.com">office@lordwaverley.com</a></p>
+        <p class="lw-social"><a href="https://uk.linkedin.com/in/lordwaverley">LinkedIn</a> <a href="https://x.com/LordWaverley">X</a></p>
       </div>
+      <form id="enquiry" class="lw-enq" method="post" action="https://api.web3forms.com/submit">
+        <input type="hidden" name="access_key" value="03c743aa-1861-477c-9322-6c7d07f3ca37">
+        <input type="hidden" name="subject" value="Website enquiry">
+        <input type="hidden" name="from_name" value="Lord Waverley website">
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <label for="enq-name"><span>Meno</span><input id="enq-name" name="name" required autocomplete="name"></label>
+        <label for="enq-org"><span>Organizácia</span><input id="enq-org" name="Organisation" required autocomplete="organization"></label>
+        <label for="enq-email"><span>E-mail</span><input id="enq-email" name="email" type="email" required autocomplete="email"></label>
+        <label for="enq-country"><span>Krajina záujmu</span><input id="enq-country" name="Country of interest" required></label>
+        <label class="wide" for="enq-subject"><span>Predmet</span><select id="enq-subject" name="Enquiry about" required>
+          <option value=""></option>
+          <option value="Market Entry">Vstup na trh</option>
+          <option value="Inward Investment">Zahraničné investície</option>
+          <option value="Free Trade Agreement Review">Posúdenie dohôd o voľnom obchode</option>
+          <option value="Representation">Zastupovanie</option>
+          <option value="Strategic Introductions">Strategické kontakty</option>
+          <option value="Executive Trade Missions">Obchodné misie na vysokej úrovni</option>
+          <option value="Conference Attendance">Účasť na konferenciách</option>
+          <option value="Geopolitical Risk">Geopolitické riziko</option>
+          <option value="Government, Parliamentary &amp; Multilateral">Vládne, parlamentné a multilaterálne záležitosti</option>
+          <option value="Article Writing">Písanie článkov</option>
+          <option value="Project Implementation">Realizácia projektov</option>
+          <option value="Sustainable Development">Udržateľný rozvoj</option>
+          <option value="Request Priority Projects">Vyžiadať prioritné projekty</option>
+          <option value="Request PPP opportunities">Vyžiadať príležitosti PPP</option>
+          <option value="Request a Geopolitics bulletin">Vyžiadať geopolitický bulletin o krajine</option>
+          <option value="Other">Iné</option>
+        </select></label>
+        <label class="wide" for="enq-message"><span>Ako vám môžeme pomôcť?</span><textarea id="enq-message" name="message" rows="4" required></textarea></label>
+        <button type="submit">Odoslať dopyt</button>
+        <p class="lw-enq-note wide"><span>Vaše údaje používame len na to, aby sme vám odpovedali a nadviazali na váš dopyt.</span> <a href="privacy.html">Oznámenie o ochrane súkromia</a></p>
+        <p class="lw-enq-status wide" role="status" aria-live="polite" tabindex="-1"></p>
+      </form>
     </div>
   </section>
 
@@ -505,6 +550,41 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         }
       })
       .catch(function () { clearTimeout(timer); plainSubmit(); });
+  });
+})();
+</script>
+<script>
+/* Enquiry form (Web3Forms). Connect and Request buttons open it with the subject chosen;
+   without JavaScript they open an email and the form posts directly. */
+(function () {
+  var f = document.getElementById('enquiry');
+  if (!f) return;
+  var status = f.querySelector('.lw-enq-status'), button = f.querySelector('button');
+  function t(s) { return window.LW ? LW.t(s) : s; }
+  function say(text, error) { status.textContent = text; status.classList.toggle('is-error', !!error); }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('[data-enquiry]');
+    if (!a) return;
+    e.preventDefault();
+    document.getElementById('enq-subject').value = a.getAttribute('data-enquiry');
+    say('');
+    f.scrollIntoView({ block: 'start' });
+    document.getElementById('enq-name').focus({ preventScroll: true });
+  });
+  f.addEventListener('submit', function (e) {
+    if (!window.fetch || !window.FormData) return;
+    e.preventDefault();
+    if (button.disabled) return;
+    var data = new FormData(f);
+    data.set('subject', 'Website enquiry: ' + data.get('Enquiry about'));
+    data.append('Site language', document.documentElement.lang || 'en');
+    button.disabled = true;
+    say(t('Sending…'));
+    fetch(f.action, { method: 'POST', headers: { Accept: 'application/json' }, body: data })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.success) throw new Error('not sent'); }); })
+      .then(function () { f.reset(); say(t('Thank you. Your enquiry has been sent.')); })
+      .catch(function () { say(t('Sorry, your enquiry could not be sent. Please write to office@lordwaverley.com.'), true); })
+      .then(function () { button.disabled = false; status.focus({ preventScroll: true }); });
   });
 })();
 </script>

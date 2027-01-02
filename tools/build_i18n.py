@@ -29,6 +29,8 @@ SCRIPT_KEYS = ['Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia East', 'Asia 
                'The online guide could not be loaded. You can still download the PDF above.',
                '{country} | Lord Waverley Country Guide', 'Language', 'Menu', 'Close', 'Sending…',
                'Thank you. Your registration has been received.',
+               'Thank you. Your enquiry has been sent.',
+               'Sorry, your enquiry could not be sent. Please write to office@lordwaverley.com.',
                'Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.']
 # English text deliberately left untranslated (names, article titles that link to English documents).
 KEEP = set(json.load(open(os.path.join(ROOT, 'i18n', 'keep.json'), encoding='utf-8')))

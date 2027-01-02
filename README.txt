@@ -96,3 +96,8 @@ HEADER
     Styles are in assets/header.css. On computers the header stays in view while scrolling.
   * Up to 820px wide, or wherever the links do not fit on one row in the page's language, a single
     "Menu" button replaces them (assets/phone-menu.js). tools/build_i18n.py links both files.
+
+ENQUIRY FORM
+  * The Contact section of the home page has an enquiry form, delivered to office@lordwaverley.com by
+    Web3Forms. The access key in the form is public by design. Buttons with data-enquiry="..." open the
+    form with that subject chosen; the value must match an option in the Subject list.

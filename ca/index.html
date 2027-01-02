@@ -78,6 +78,23 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-bul-card h3{overflow-wrap:anywhere}.lw-bul-card h3:lang(hy){font-size:24px;line-height:1.3}
 @media (max-width:820px){.lw-bul-in{padding:72px 24px}.lw-bul-grid{grid-template-columns:minmax(0,1fr);gap:20px}.lw-bul-card{padding:28px 22px}.lw-bul-act a{flex-basis:100%}}
 </style>
+<style>
+.lw-contact{max-width:1240px;margin:0 auto;padding:104px 24px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 64px;align-items:start}
+.lw-contact h2{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(36px,4.4vw,58px);line-height:1.05;color:#FFFFFF}
+.lw-contact>div p{margin:24px 0 0;font-size:17px;color:#E6E9EE}
+.lw-contact>div p a{color:#FFFFFF;display:inline-block;padding:8px 0}
+.lw-contact>div .lw-social{margin-top:4px;display:flex;gap:24px}
+@media (max-width:900px){.lw-contact{grid-template-columns:minmax(0,1fr);padding:72px 24px}}
+.lw-enq{background:#FFFFFF;color:#0E1A2B;padding:32px;border-top:4px solid #DCCBA4;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:0}
+.lw-enq label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.lw-enq .wide{grid-column:1/-1}
+.lw-enq input,.lw-enq select,.lw-enq textarea{width:100%;min-height:46px;font:400 16px Inter,system-ui,sans-serif;color:#0E1A2B;background:#FFFFFF;border:1px solid #8C8676;border-radius:2px;padding:10px 12px}
+.lw-enq :is(input,select,textarea):focus{outline:2px solid #7A5C2E;outline-offset:1px}
+.lw-enq button{justify-self:start;min-height:48px;padding:0 28px;border:0;border-radius:2px;background:#0E1A2B;color:#DCCBA4;font:600 16px Inter,system-ui,sans-serif;cursor:pointer}
+.lw-enq-note{margin:0;font-size:14px;color:#4A5568}
+.lw-enq-status{margin:0;font-size:15px;font-weight:600;color:#1F5E3A}.lw-enq-status:empty{display:none}.lw-enq-status.is-error{color:#9B2C2C}.lw-enq-status:focus{outline:none}.lw-enq button:disabled{opacity:.6;cursor:default}.lw-enq button:focus-visible{outline:2px solid #7A5C2E;outline-offset:2px}.lw-enq label{min-width:0;overflow-wrap:anywhere;justify-content:flex-end}
+@media (max-width:560px){.lw-enq{grid-template-columns:minmax(0,1fr);padding:24px 20px}.lw-enq button{justify-self:stretch}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -144,7 +161,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 <link rel="alternate" hreflang="lb" href="https://www.lordwaverley.com/lb/">
 <link rel="alternate" hreflang="mt" href="https://www.lordwaverley.com/mt/">
 <link rel="alternate" hreflang="x-default" href="https://www.lordwaverley.com/">
-<script>window.LW_STRINGS={"Europe": "Europa", "Africa": "Àfrica", "Middle East": "Orient Mitjà", "Eurasia": "Euràsia", "Asia East": "Àsia Oriental", "Asia South": "Àsia Meridional", "Oceania": "Oceania", "North America": "Amèrica del Nord", "Latin America": "Amèrica Llatina", "Caribbean": "Carib", "All regions": "Totes les regions", "Showing {n} of {total} country profiles": "Es mostren {n} de {total} perfils de països", "Showing all {n} pieces": "Es mostren les {n} publicacions", "Showing {n} of {total} pieces": "Es mostren {n} de {total} publicacions", "Guide not found": "No s'ha trobat la guia", "Choose a country from the country list to read its guide.": "Trieu un país de la llista per llegir-ne la guia.", "{country} Country Guide": "Guia de país: {country}", "Download the PDF guide to {country}": "Baixeu la guia en PDF: {country}", "The online guide could not be loaded. You can still download the PDF above.": "No s'ha pogut carregar la guia en línia. Encara podeu baixar el PDF de més amunt.", "{country} | Lord Waverley Country Guide": "{country} | Guia de país de Lord Waverley", "Language": "Idioma", "Menu": "Menú", "Close": "Tanca", "Sending…": "S'està enviant…", "Thank you. Your registration has been received.": "Gràcies. Hem rebut el vostre registre.", "Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.": "No s'ha pogut enviar el registre. Torneu-ho a provar o escriviu a office@lordwaverley.com."};</script>
+<script>window.LW_STRINGS={"Europe": "Europa", "Africa": "Àfrica", "Middle East": "Orient Mitjà", "Eurasia": "Euràsia", "Asia East": "Àsia Oriental", "Asia South": "Àsia Meridional", "Oceania": "Oceania", "North America": "Amèrica del Nord", "Latin America": "Amèrica Llatina", "Caribbean": "Carib", "All regions": "Totes les regions", "Showing {n} of {total} country profiles": "Es mostren {n} de {total} perfils de països", "Showing all {n} pieces": "Es mostren les {n} publicacions", "Showing {n} of {total} pieces": "Es mostren {n} de {total} publicacions", "Guide not found": "No s'ha trobat la guia", "Choose a country from the country list to read its guide.": "Trieu un país de la llista per llegir-ne la guia.", "{country} Country Guide": "Guia de país: {country}", "Download the PDF guide to {country}": "Baixeu la guia en PDF: {country}", "The online guide could not be loaded. You can still download the PDF above.": "No s'ha pogut carregar la guia en línia. Encara podeu baixar el PDF de més amunt.", "{country} | Lord Waverley Country Guide": "{country} | Guia de país de Lord Waverley", "Language": "Idioma", "Menu": "Menú", "Close": "Tanca", "Sending…": "S'està enviant…", "Thank you. Your registration has been received.": "Gràcies. Hem rebut el vostre registre.", "Thank you. Your enquiry has been sent.": "Gràcies. La vostra consulta s'ha enviat.", "Sorry, your enquiry could not be sent. Please write to office@lordwaverley.com.": "Ho sentim, la consulta no s'ha pogut enviar. Escriviu a office@lordwaverley.com.", "Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.": "No s'ha pogut enviar el registre. Torneu-ho a provar o escriviu a office@lordwaverley.com."};</script>
 <script src="../assets/i18n.js?v=1477809c"></script>
 <link rel="stylesheet" href="../assets/header.css?v=e8cf9a89">
 <script src="../assets/phone-menu.js?v=fff2b2dc"></script>
@@ -208,33 +225,33 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         <div class="lw-svc-group">
           <h3>Entrada al mercat i inversió</h3>
           <ul>
-            <li><div class="lw-svc-head"><h4>Entrada al mercat</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Contacteu-nos</a></div><p>Identificació d'oportunitats i suport a l'entrada en mercats d'arreu del món, avaluacions de risc, recerca de socis i estratègies de localització.</p></li>
-            <li><div class="lw-svc-head"><h4>Inversió estrangera</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Contacteu-nos</a></div><p>Presentació de nous mercats als inversors i ajuda a governs i empreses per atraure i assegurar inversió estrangera.</p></li>
-            <li><div class="lw-svc-head"><h4>Revisió d'acords de lliure comerç</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Contacteu-nos</a></div><p>Assessorament per examinar negociacions de lliure comerç, avaluar els efectes dels aranzels i identificar noves oportunitats d'accés al mercat.</p></li>
+            <li><div class="lw-svc-head"><h4>Entrada al mercat</h4><a class="lw-svc-link" data-enquiry="Market Entry" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Contacteu-nos</a></div><p>Identificació d'oportunitats i suport a l'entrada en mercats d'arreu del món, avaluacions de risc, recerca de socis i estratègies de localització.</p></li>
+            <li><div class="lw-svc-head"><h4>Inversió estrangera</h4><a class="lw-svc-link" data-enquiry="Inward Investment" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Contacteu-nos</a></div><p>Presentació de nous mercats als inversors i ajuda a governs i empreses per atraure i assegurar inversió estrangera.</p></li>
+            <li><div class="lw-svc-head"><h4>Revisió d'acords de lliure comerç</h4><a class="lw-svc-link" data-enquiry="Free Trade Agreement Review" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Contacteu-nos</a></div><p>Assessorament per examinar negociacions de lliure comerç, avaluar els efectes dels aranzels i identificar noves oportunitats d'accés al mercat.</p></li>
           </ul>
         </div>
         <div class="lw-svc-group">
           <h3>Representació i contactes</h3>
           <ul>
-            <li><div class="lw-svc-head"><h4>Representació</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Contacteu-nos</a></div><p>Una presència permanent al mercat en nom de les empreses, que en representa els interessos davant de socis, distribuïdors i clients.</p></li>
-            <li><div class="lw-svc-head"><h4>Contactes estratègics</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Contacteu-nos</a></div><p>Facilitació de contactes amb actors institucionals i empresarials clau per crear aliances i col·laboració.</p></li>
-            <li><div class="lw-svc-head"><h4>Missions comercials d'alt nivell</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Contacteu-nos</a></div><p>Programes que faciliten reunions d'alt nivell amb càrrecs públics, líders empresarials i inversors, amb coordinació logística.</p></li>
-            <li><div class="lw-svc-head"><h4>Assistència a conferències</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20Attendance">Contacteu-nos</a></div><p>Assistència a conferències internacionals clau en nom dels clients per establir contactes, intervenir quan calgui i informar àmpliament dels debats.</p></li>
+            <li><div class="lw-svc-head"><h4>Representació</h4><a class="lw-svc-link" data-enquiry="Representation" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Contacteu-nos</a></div><p>Una presència permanent al mercat en nom de les empreses, que en representa els interessos davant de socis, distribuïdors i clients.</p></li>
+            <li><div class="lw-svc-head"><h4>Contactes estratègics</h4><a class="lw-svc-link" data-enquiry="Strategic Introductions" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Contacteu-nos</a></div><p>Facilitació de contactes amb actors institucionals i empresarials clau per crear aliances i col·laboració.</p></li>
+            <li><div class="lw-svc-head"><h4>Missions comercials d'alt nivell</h4><a class="lw-svc-link" data-enquiry="Executive Trade Missions" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Contacteu-nos</a></div><p>Programes que faciliten reunions d'alt nivell amb càrrecs públics, líders empresarials i inversors, amb coordinació logística.</p></li>
+            <li><div class="lw-svc-head"><h4>Assistència a conferències</h4><a class="lw-svc-link" data-enquiry="Conference Attendance" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20Attendance">Contacteu-nos</a></div><p>Assistència a conferències internacionals clau en nom dels clients per establir contactes, intervenir quan calgui i informar àmpliament dels debats.</p></li>
           </ul>
         </div>
         <div class="lw-svc-group">
           <h3>Polítiques i geopolítica</h3>
           <ul>
-            <li><div class="lw-svc-head"><h4>Risc geopolític</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Contacteu-nos</a></div><p>Informes de països i regions per a consells d'administració i alta direcció, que identifiquen riscos i novetats.</p></li>
-            <li><div class="lw-svc-head"><h4>Governs, parlaments i organismes multilaterals</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Contacteu-nos</a></div><p>Seguiment i anàlisi de l'evolució estatal i regional, amb el suport de l'anàlisi de mitjans i la redacció d'articles.</p></li>
-            <li><div class="lw-svc-head"><h4>Redacció d'articles</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20Writing">Contacteu-nos</a></div><p>Anàlisi de l'evolució geoestratègica nacional i regional, els entorns polítics, les rèpliques i tots els assumptes relacionats amb el comerç.</p></li>
+            <li><div class="lw-svc-head"><h4>Risc geopolític</h4><a class="lw-svc-link" data-enquiry="Geopolitical Risk" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Contacteu-nos</a></div><p>Informes de països i regions per a consells d'administració i alta direcció, que identifiquen riscos i novetats.</p></li>
+            <li><div class="lw-svc-head"><h4>Governs, parlaments i organismes multilaterals</h4><a class="lw-svc-link" data-enquiry="Government, Parliamentary &amp; Multilateral" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Contacteu-nos</a></div><p>Seguiment i anàlisi de l'evolució estatal i regional, amb el suport de l'anàlisi de mitjans i la redacció d'articles.</p></li>
+            <li><div class="lw-svc-head"><h4>Redacció d'articles</h4><a class="lw-svc-link" data-enquiry="Article Writing" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20Writing">Contacteu-nos</a></div><p>Anàlisi de l'evolució geoestratègica nacional i regional, els entorns polítics, les rèpliques i tots els assumptes relacionats amb el comerç.</p></li>
           </ul>
         </div>
         <div class="lw-svc-group">
           <h3>Projectes i desenvolupament sostenible</h3>
           <ul>
-            <li><div class="lw-svc-head"><h4>Execució de projectes</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20Implementation">Contacteu-nos</a></div><p>Del concepte a l'execució: participació de les parts interessades, enllaç amb el govern, presentació de socis i finançadors i coordinació sobre el terreny.</p></li>
-            <li><div class="lw-svc-head"><h4>Desenvolupament sostenible</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Contacteu-nos</a></div><p>Contribució a l'agenda dels Objectius de Desenvolupament Sostenible (SDG) de l'ONU posterior al 2030 i elaboració de marcs ESG i CSR.</p></li>
+            <li><div class="lw-svc-head"><h4>Execució de projectes</h4><a class="lw-svc-link" data-enquiry="Project Implementation" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20Implementation">Contacteu-nos</a></div><p>Del concepte a l'execució: participació de les parts interessades, enllaç amb el govern, presentació de socis i finançadors i coordinació sobre el terreny.</p></li>
+            <li><div class="lw-svc-head"><h4>Desenvolupament sostenible</h4><a class="lw-svc-link" data-enquiry="Sustainable Development" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Contacteu-nos</a></div><p>Contribució a l'agenda dels Objectius de Desenvolupament Sostenible (SDG) de l'ONU posterior al 2030 i elaboració de marcs ESG i CSR.</p></li>
           </ul>
         </div>
       </div>
@@ -322,12 +339,12 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         <article class="lw-bul-card" id="priority-projects">
           <h3>Projectes prioritaris</h3>
           <p>Projectes seleccionats de comerç i inversió, incloses oportunitats de col·laboració publicoprivada (PPP), identificats i avaluats per a empreses i inversors preparats per actuar.</p>
-          <div class="lw-bul-act"><a href="mailto:office@lordwaverley.com?subject=Priority%20Projects%3A%20country%20bulletin%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Sol·liciteu projectes prioritaris</a><a href="mailto:office@lordwaverley.com?subject=PPP%20opportunities%3A%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Sol·liciteu oportunitats PPP</a></div>
+          <div class="lw-bul-act"><a data-enquiry="Request Priority Projects" href="mailto:office@lordwaverley.com?subject=Priority%20Projects%3A%20country%20bulletin%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Sol·liciteu projectes prioritaris</a><a data-enquiry="Request PPP opportunities" href="mailto:office@lordwaverley.com?subject=PPP%20opportunities%3A%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Sol·liciteu oportunitats PPP</a></div>
         </article>
         <article class="lw-bul-card" id="geopolitics">
           <h3>Geopolítica</h3>
           <p>Anàlisi independent de l'evolució política, de seguretat i econòmica que configura cada mercat, escrita per a consells d'administració, inversors i governs.</p>
-          <div class="lw-bul-act"><a href="mailto:office@lordwaverley.com?subject=Geopolitics%3A%20country%20bulletin%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Sol·liciteu el butlletí geopolític d'un país</a></div>
+          <div class="lw-bul-act"><a data-enquiry="Request a Geopolitics bulletin" href="mailto:office@lordwaverley.com?subject=Geopolitics%3A%20country%20bulletin%20request&amp;body=Country%20or%20countries%20of%20interest%3A%20">Sol·liciteu el butlletí geopolític d'un país</a></div>
         </article>
       </div>
       <p class="lw-bul-mail">O escriviu a <a href="mailto:office@lordwaverley.com?subject=Bulletin%20request">office@lordwaverley.com</a></p>
@@ -387,17 +404,45 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
   <p style="text-align:center;margin:0;padding:0 24px 64px"><a href="articles-speeches.html">Vegeu totes les perspectives →</a></p>
 
   <section id="contact" style="background: #2F4B57; color: #FFFFFF">
-    <div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: center">
-      <h2 style="flex: 1 1 480px; min-width: 0; margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: clamp(36px, 4.4vw, 58px); line-height: 1.05; color: #FFFFFF">Comenceu una conversa sobre el vostre pròxim mercat.</h2>
-      <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-        <a href="mailto:office@lordwaverley.com" style="background: #DCCBA4; color: #0E1A2B; text-decoration: none; font-weight: 600; padding: 18px 24px; border-radius: 2px; display: flex; justify-content: space-between; align-items: center">office@lordwaverley.com
-          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-        </a>
-        <div style="display: flex; gap: 12px">
-          <a href="https://uk.linkedin.com/in/lordwaverley" style="flex: 1; text-align: center; border: 1px solid #8FAAB4; color: #FFFFFF; text-decoration: none; padding: 14px; border-radius: 2px; font-weight: 500">LinkedIn</a>
-          <a href="https://x.com/LordWaverley" style="flex: 1; text-align: center; border: 1px solid #8FAAB4; color: #FFFFFF; text-decoration: none; padding: 14px; border-radius: 2px; font-weight: 500">X</a>
-        </div>
+    <div class="lw-contact">
+      <div>
+        <h2>Comenceu una conversa sobre el vostre pròxim mercat.</h2>
+        <p>O escriviu a <a href="mailto:office@lordwaverley.com">office@lordwaverley.com</a></p>
+        <p class="lw-social"><a href="https://uk.linkedin.com/in/lordwaverley">LinkedIn</a> <a href="https://x.com/LordWaverley">X</a></p>
       </div>
+      <form id="enquiry" class="lw-enq" method="post" action="https://api.web3forms.com/submit">
+        <input type="hidden" name="access_key" value="03c743aa-1861-477c-9322-6c7d07f3ca37">
+        <input type="hidden" name="subject" value="Website enquiry">
+        <input type="hidden" name="from_name" value="Lord Waverley website">
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <label for="enq-name"><span>Nom</span><input id="enq-name" name="name" required autocomplete="name"></label>
+        <label for="enq-org"><span>Organització</span><input id="enq-org" name="Organisation" required autocomplete="organization"></label>
+        <label for="enq-email"><span>Correu electrònic</span><input id="enq-email" name="email" type="email" required autocomplete="email"></label>
+        <label for="enq-country"><span>País d'interès</span><input id="enq-country" name="Country of interest" required></label>
+        <label class="wide" for="enq-subject"><span>Assumpte</span><select id="enq-subject" name="Enquiry about" required>
+          <option value=""></option>
+          <option value="Market Entry">Entrada al mercat</option>
+          <option value="Inward Investment">Inversió estrangera</option>
+          <option value="Free Trade Agreement Review">Revisió d'acords de lliure comerç</option>
+          <option value="Representation">Representació</option>
+          <option value="Strategic Introductions">Contactes estratègics</option>
+          <option value="Executive Trade Missions">Missions comercials d'alt nivell</option>
+          <option value="Conference Attendance">Assistència a conferències</option>
+          <option value="Geopolitical Risk">Risc geopolític</option>
+          <option value="Government, Parliamentary &amp; Multilateral">Governs, parlaments i organismes multilaterals</option>
+          <option value="Article Writing">Redacció d'articles</option>
+          <option value="Project Implementation">Execució de projectes</option>
+          <option value="Sustainable Development">Desenvolupament sostenible</option>
+          <option value="Request Priority Projects">Sol·liciteu projectes prioritaris</option>
+          <option value="Request PPP opportunities">Sol·liciteu oportunitats PPP</option>
+          <option value="Request a Geopolitics bulletin">Sol·liciteu el butlletí geopolític d'un país</option>
+          <option value="Other">Altres</option>
+        </select></label>
+        <label class="wide" for="enq-message"><span>Com us podem ajudar?</span><textarea id="enq-message" name="message" rows="4" required></textarea></label>
+        <button type="submit">Envieu la consulta</button>
+        <p class="lw-enq-note wide"><span>Només fem servir les vostres dades per respondre-us i fer-ne el seguiment.</span> <a href="privacy.html">Avís de privacitat</a></p>
+        <p class="lw-enq-status wide" role="status" aria-live="polite" tabindex="-1"></p>
+      </form>
     </div>
   </section>
 
@@ -505,6 +550,41 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         }
       })
       .catch(function () { clearTimeout(timer); plainSubmit(); });
+  });
+})();
+</script>
+<script>
+/* Enquiry form (Web3Forms). Connect and Request buttons open it with the subject chosen;
+   without JavaScript they open an email and the form posts directly. */
+(function () {
+  var f = document.getElementById('enquiry');
+  if (!f) return;
+  var status = f.querySelector('.lw-enq-status'), button = f.querySelector('button');
+  function t(s) { return window.LW ? LW.t(s) : s; }
+  function say(text, error) { status.textContent = text; status.classList.toggle('is-error', !!error); }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('[data-enquiry]');
+    if (!a) return;
+    e.preventDefault();
+    document.getElementById('enq-subject').value = a.getAttribute('data-enquiry');
+    say('');
+    f.scrollIntoView({ block: 'start' });
+    document.getElementById('enq-name').focus({ preventScroll: true });
+  });
+  f.addEventListener('submit', function (e) {
+    if (!window.fetch || !window.FormData) return;
+    e.preventDefault();
+    if (button.disabled) return;
+    var data = new FormData(f);
+    data.set('subject', 'Website enquiry: ' + data.get('Enquiry about'));
+    data.append('Site language', document.documentElement.lang || 'en');
+    button.disabled = true;
+    say(t('Sending…'));
+    fetch(f.action, { method: 'POST', headers: { Accept: 'application/json' }, body: data })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.success) throw new Error('not sent'); }); })
+      .then(function () { f.reset(); say(t('Thank you. Your enquiry has been sent.')); })
+      .catch(function () { say(t('Sorry, your enquiry could not be sent. Please write to office@lordwaverley.com.'), true); })
+      .then(function () { button.disabled = false; status.focus({ preventScroll: true }); });
   });
 })();
 </script>
