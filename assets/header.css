@@ -27,6 +27,7 @@ html.lw-js:not(.lw-compact){scroll-padding-top:88px}
 .lw-tighter .lw-header-bar{column-gap:20px}
 .lw-tighter .lw-brand b{font-size:25px}
 .lw-tighter .lw-brand small{display:none}
+html.lw-js.lw-tighter:not(.lw-compact){scroll-padding-top:71px}
 @media print{.lw-js .lw-header{position:static!important}}
 
 /* Phones, and any window too narrow for the row: one Menu button. */

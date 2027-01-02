@@ -92,7 +92,7 @@ SUPPLIER REGISTRATION (ON HOLD)
 
 HEADER
   * Every page has the same header: Advisory, Country Guides, Bulletins, Perspectives, About, Contact.
-    "Bulletins" opens Priority Projects on the home page, with the Geopolitics Bulletin directly below.
+    "Bulletins" opens the Bulletins section of the home page: Priority Projects and Geopolitics, side by side.
     Styles are in assets/header.css. On computers the header stays in view while scrolling.
   * Up to 820px wide, or wherever the links do not fit on one row in the page's language, a single
     "Menu" button replaces them (assets/phone-menu.js). tools/build_i18n.py links both files.
